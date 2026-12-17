@@ -1,0 +1,414 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e9c469697ca27434d4a8e825fbb0661, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::GameDatabase
+  heroes:
+  - id: Guardian
+    displayName: Aldric
+    title: El Guardián del Alba
+    description: Caballero veterano. Su espadazo es amplio y contundente.
+    prefab: {fileID: 3471777656060524321, guid: c4c39dd6610384526b072d9254675650, type: 3}
+    maxHealth: 6
+    moveSpeed: 6.8
+    damage: 2
+    attackCooldown: 0.45
+    ranged: 0
+    color: {r: 1.0000, g: 0.8200, b: 0.4500, a: 1}
+  - id: Heroine
+    displayName: Lyra
+    title: La Danzarina del Puente
+    description: Rápida y ágil. Golpes cortos pero muy veloces.
+    prefab: {fileID: 6951702967034382088, guid: daf562d4472f84f88aa8182f3cdebdf0, type: 3}
+    maxHealth: 5
+    moveSpeed: 7.8
+    damage: 1
+    attackCooldown: 0.24
+    ranged: 0
+    color: {r: 1.0000, g: 0.5500, b: 0.7500, a: 1}
+  - id: Detective
+    displayName: Vex
+    title: El Detective de Neón
+    description: Dispara desde lejos con su revólver. Tiene menos vida.
+    prefab: {fileID: 6552674531338814329, guid: 0a179edc1c78d48e2a9fc27272a22a62, type: 3}
+    maxHealth: 4
+    moveSpeed: 7.1
+    damage: 1
+    attackCooldown: 0.4
+    ranged: 1
+    color: {r: 0.4500, g: 0.9000, b: 1.0000, a: 1}
+  - id: Marine
+    displayName: Nova
+    title: La Marine Estelar
+    description: Rifle pesado de largo alcance y armadura resistente.
+    prefab: {fileID: 7736642468887527370, guid: b860e590747084c659af9349931ef12e, type: 3}
+    maxHealth: 6
+    moveSpeed: 6.5
+    damage: 2
+    attackCooldown: 0.6
+    ranged: 1
+    color: {r: 0.5500, g: 1.0000, b: 0.6000, a: 1}
+  enemies:
+  - id: AlienFlyer
+    prefab: {fileID: 5300557484668731017, guid: cbfefc6afca274ffda1aed98e58b0d6e, type: 3}
+    flyer: 1
+  - id: AlienWalker
+    prefab: {fileID: 1309486673830362699, guid: e157f0d8ee7124115b3bd57458389c6a, type: 3}
+    flyer: 0
+  - id: Bipedal
+    prefab: {fileID: 8644456556272805697, guid: 42d392ca8321a4ef49ac3d329c045e7d, type: 3}
+    flyer: 0
+  - id: Bird
+    prefab: {fileID: 643972982075420405, guid: 5a72579c6e524424b932b33ceb4e4cc4, type: 3}
+    flyer: 1
+  - id: Crow
+    prefab: {fileID: 7099652776280024354, guid: 77411d3315f4749328991b9e5fbb7b9c, type: 3}
+    flyer: 1
+  - id: Death
+    prefab: {fileID: 5499239895236247448, guid: 37354b91571414d7ab29668119e0d58a, type: 3}
+    flyer: 0
+  - id: EyeDemon
+    prefab: {fileID: 7743862308134761104, guid: 505c035eee46e476f8b6f44179d111d0, type: 3}
+    flyer: 1
+  - id: FireSkull
+    prefab: {fileID: 8924952482241509195, guid: b0751799411564a9eb6ff3f7917d1c74, type: 3}
+    flyer: 1
+  - id: Ghost
+    prefab: {fileID: 7483372589605567588, guid: dd2ef47c057614d3a9d85d5fc9b4fff8, type: 3}
+    flyer: 1
+  - id: HellHound
+    prefab: {fileID: 5414728744457023294, guid: f59f29696d47f4b8a91590eed5892361, type: 3}
+    flyer: 0
+  - id: Lizard
+    prefab: {fileID: 4476504011264041995, guid: 359019039e681449b902de635f70aa3d, type: 3}
+    flyer: 0
+  - id: Mech
+    prefab: {fileID: 2664802666970951517, guid: 805e95270ad264d5ea10709a7049c7be, type: 3}
+    flyer: 0
+  - id: Meerman
+    prefab: {fileID: 2175260487734187387, guid: 889f46144834c4f87b2b6ef43fc8f53f, type: 3}
+    flyer: 0
+  - id: Nightmare
+    prefab: {fileID: 2982174724864536341, guid: 64882113c019940c3b07d8c7faad51bc, type: 3}
+    flyer: 0
+  - id: Ogre
+    prefab: {fileID: 7271563415959022140, guid: d8c5eaf1f97604e6084684a56cea2895, type: 3}
+    flyer: 0
+  - id: Snake
+    prefab: {fileID: 7364675974707342367, guid: cc6eb102c9cc043a4b87cb329c0032ff, type: 3}
+    flyer: 0
+  - id: Toad
+    prefab: {fileID: 4722297708235838745, guid: 89a643940906e49cabc71d7547a2ec4d, type: 3}
+    flyer: 0
+  - id: Werewolf
+    prefab: {fileID: 6200827255960095920, guid: 60d8d2bbbe3cb4563b566e905fee52ed, type: 3}
+    flyer: 0
+  - id: Wolf
+    prefab: {fileID: 5495124176495525188, guid: c56f43323fe0b4d10bb863f9f12ffe22, type: 3}
+    flyer: 0
+  themes:
+  - id: NatureDay
+    top:
+    - {fileID: 11400000, guid: 234320c3c00154084afeaf75c547c211, type: 2}
+    fill:
+    - {fileID: 11400000, guid: a133945d8ab4045e6be48ac5ac7352e1, type: 2}
+    - {fileID: 11400000, guid: 3d94a97b4c262493db592df0198a7cce, type: 2}
+    deco:
+    - {fileID: 11400000, guid: 68a9e196da4ee4520a4b423b299697e0, type: 2}
+    - {fileID: 11400000, guid: dfa5ae9b4accf45318f2feacdf66234c, type: 2}
+    - {fileID: 11400000, guid: 483d577b4f6ce481ea09e745440f9642, type: 2}
+    - {fileID: 11400000, guid: 306a63f9c25ae43fb931af146a00e01f, type: 2}
+    background: {r: 0.4392, g: 0.8902, b: 0.8078, a: 1}
+    layers:
+    - sprite: {fileID: 3836954968553550457, guid: 6b3a9b02e60bd4b8ea58c87f69655840, type: 3}
+      factor: 1.0
+      order: -60
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 8287873616420496286, guid: 099d07cb8b19b412bbf8186771c1a1ff, type: 3}
+      factor: 0.8
+      order: -50
+      autoScroll: 0.2
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: -1673732733077124514, guid: 86784080d18024e4f8a49e9ab12a0d1a, type: 3}
+      factor: 0.4
+      order: -30
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+  - id: HauntedForest
+    top:
+    - {fileID: 11400000, guid: 457ca7e96301743ec933c403be860db9, type: 2}
+    fill:
+    - {fileID: 11400000, guid: 4c77630889e304fa784eba33939bbb14, type: 2}
+    - {fileID: 11400000, guid: e61629dc026274a46991623dbfc05059, type: 2}
+    - {fileID: 11400000, guid: dc7426fb2b06e4ba3a1cf594f5ddfc13, type: 2}
+    deco:
+    - {fileID: 11400000, guid: ca4138560c5f54a299f8617b2ad788c3, type: 2}
+    - {fileID: 11400000, guid: 6853abc368657475795040ad0f3c3156, type: 2}
+    background: {r: 0.0000, g: 0.0000, b: 0.0000, a: 1}
+    layers:
+    - sprite: {fileID: -4571828015118065507, guid: 6bf4eb7ff294340ba9070de9d1a0b684, type: 3}
+      factor: 0.9
+      order: -60
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: -5348974160857761915, guid: 4759f75fa995b419bad08d56c94bda57, type: 3}
+      factor: 0.5
+      order: -40
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+  - id: Ocean
+    top:
+    - {fileID: 11400000, guid: a17775e88a32f42198598cbc5bf5f13e, type: 2}
+    - {fileID: 11400000, guid: 8afc9921c88844fa5b65048c693dc139, type: 2}
+    fill:
+    - {fileID: 11400000, guid: 01007496a04c649d48752e1c8ce340e9, type: 2}
+    - {fileID: 11400000, guid: 40ca780577fe0475e823c9cd1b7a69a4, type: 2}
+    deco: []
+    background: {r: 0.0000, g: 0.0000, b: 0.3137, a: 1}
+    layers:
+    - sprite: {fileID: 5000927251509650613, guid: 6bab1fec1fd09493580b105e65c2f97e, type: 3}
+      factor: 1.0
+      order: -60
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 2669142961033076756, guid: cdc4cdce813df4e0d95e95f3e363227c, type: 3}
+      factor: 0.9
+      order: -50
+      autoScroll: 0.1
+      mode: 2
+      pad: 138
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: -2388798164957006699, guid: b67f2349b99a04be2b928914fb20913f, type: 3}
+      factor: 0.5
+      order: -30
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+  - id: NightTown
+    top:
+    - {fileID: 11400000, guid: 7deb59231b1e2450cb2c5982c9818ce7, type: 2}
+    fill:
+    - {fileID: 11400000, guid: c34e5f0622f254293a5b26c0f68885f1, type: 2}
+    - {fileID: 11400000, guid: f4df5126d1b274ccaa1331701700f31d, type: 2}
+    deco: []
+    background: {r: 0.0157, g: 0.0471, b: 0.0471, a: 1}
+    layers:
+    - sprite: {fileID: -1393780972707952050, guid: 6c01186fb1a8d4c4fabd524b809ee8f5, type: 3}
+      factor: 1.0
+      order: -60
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: -8380668425993439283, guid: 6e9405536904f4a54876be7df6d7464d, type: 3}
+      factor: 0.9
+      order: -55
+      autoScroll: 0.15
+      mode: 2
+      pad: 114
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 8639955703583946913, guid: 2112219c06b904733888089b07b0edac, type: 3}
+      factor: 0.75
+      order: -50
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 6152459901981532003, guid: 9f2cf608851af4c9fa98ec52ab2dcf75, type: 3}
+      factor: 0.75
+      order: -49
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: -6103330956763075572, guid: b65a3e1e2d6034d4699e1e323ebb0543, type: 3}
+      factor: 0.6
+      order: -40
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 3098567784362342679, guid: 511450835870849ed854af6decb9788a, type: 3}
+      factor: 0.4
+      order: -30
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 8226627551856719830, guid: 23ca48c12e77f44a090a4c2f83c90635, type: 3}
+      factor: 0.2
+      order: -20
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+  - id: AlienWorld
+    top:
+    - {fileID: 11400000, guid: 788bc5afd5403413ebcb0a6217bbfe8c, type: 2}
+    - {fileID: 11400000, guid: 7699a2d4c804a43e99ca694f8ce88bcc, type: 2}
+    - {fileID: 11400000, guid: 76f05b6e48d5e430680f0c09009a24cd, type: 2}
+    fill:
+    - {fileID: 11400000, guid: 623353007aaf04c8abe33c8c4e7e4697, type: 2}
+    - {fileID: 11400000, guid: 0d93a349984c841ff9a754bc8b5838be, type: 2}
+    deco: []
+    background: {r: 0.1216, g: 0.5333, b: 0.4667, a: 1}
+    layers:
+    - sprite: {fileID: 3836954968553550457, guid: c05e7d9326d1644c69f6755ff6be2561, type: 3}
+      factor: 1.0
+      order: -60
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 7157815118533062629, guid: 748e95ddb5a9e43499d7c5d11b642335, type: 3}
+      factor: 0.5
+      order: -30
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+  - id: Cyberpunk
+    top:
+    - {fileID: 11400000, guid: 9f0d4384e560b4c158f22b63ad6e17e5, type: 2}
+    - {fileID: 11400000, guid: 738f4ebbadf19476ba1a91a7782192f3, type: 2}
+    - {fileID: 11400000, guid: 70f19f9c4b5bf45ad90a48f9a26bc879, type: 2}
+    - {fileID: 11400000, guid: ee98d12ec0d454a0baadc314970142f8, type: 2}
+    fill:
+    - {fileID: 11400000, guid: f7c01d4b045664f15a0b7cb66f771f70, type: 2}
+    - {fileID: 11400000, guid: c13a32ac00d674b93915a2e4a6032fa1, type: 2}
+    - {fileID: 11400000, guid: 64c9ca6d2b0d146caa38cea043b9da6c, type: 2}
+    - {fileID: 11400000, guid: 9f7dcd8cf08c949c0aed7b230cea83f9, type: 2}
+    deco: []
+    background: {r: 0.1569, g: 0.1137, b: 0.3176, a: 1}
+    layers:
+    - sprite: {fileID: -4571828015118065507, guid: 615134ae687834988a9d4bb0a5900dcc, type: 3}
+      factor: 0.95
+      order: -60
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 1168926902407322946, guid: 413ce08b1656a47ffb0a71e622af5a1a, type: 3}
+      factor: 0.6
+      order: -40
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: -2690792559708188323, guid: 9d0fdac0bb4634bc48abc48d16ec4b08, type: 3}
+      factor: 0.3
+      order: -20
+      autoScroll: 0
+      mode: 1
+      pad: 0
+      propPosition: {x: 0, y: 0}
+  - id: LavaCaves
+    top:
+    - {fileID: 11400000, guid: 2a65080305d8a447ba941af4a8bdcaa4, type: 2}
+    - {fileID: 11400000, guid: 1c9894421ade241a6a80d5333a0a1644, type: 2}
+    - {fileID: 11400000, guid: 003f1bab4439c48c28c446cbe9a6e8c4, type: 2}
+    - {fileID: 11400000, guid: d162f3f5779bf4c7e87a523b2ec37666, type: 2}
+    fill:
+    - {fileID: 11400000, guid: 53940f764f7354447822d5694a518106, type: 2}
+    - {fileID: 11400000, guid: e64974a1c1904414eb51e4000e22f25a, type: 2}
+    - {fileID: 11400000, guid: b277b7c6103dd410cb19fd75e30039f0, type: 2}
+    - {fileID: 11400000, guid: 76436ad6e1a1d443a9c78e4656c980cd, type: 2}
+    - {fileID: 11400000, guid: cdc801141ec2644cb907271658cebe69, type: 2}
+    deco: []
+    background: {r: 0.2039, g: 0.1020, b: 0.2157, a: 1}
+    layers:
+    - sprite: {fileID: -7443756053782179069, guid: a8e82a973cf8643bfa6d61ac607e1a0a, type: 3}
+      factor: 0.95
+      order: -60
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+    - sprite: {fileID: 6174827821617950263, guid: c90d02760ecdc4c65b6bc53c07e804b7, type: 3}
+      factor: 0.5
+      order: -30
+      autoScroll: 0
+      mode: 0
+      pad: 0
+      propPosition: {x: 0, y: 0}
+  gemFrames:
+  - {fileID: 9210607449020557956, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: 6400733605626134326, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: -4886887311738216052, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: 2115236787878265794, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: -2295784002400146053, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: -2935356562714780995, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: -9189006928211052157, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  blueGemFrames:
+  - {fileID: 420588181827594127, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: 3707206106707643058, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: -5851287251130971556, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: 6035361163098458247, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: -6220878475026411388, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: -8114805229877108020, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  - {fileID: -975211214355936631, guid: 9677044670f9a42beab36ce00ec5ff9f, type: 3}
+  hitFrames:
+  - {fileID: -4483274782111736916, guid: a0bdecd9a9f1f4a9483453a50c374789, type: 3}
+  - {fileID: -5274358452612069277, guid: 4145043bd5cf54d2c959ed704d2bcf94, type: 3}
+  - {fileID: -8489070583986081881, guid: 1c3d42d9a4f1c47f58ae78d4d5ba771f, type: 3}
+  enemyDeathFrames:
+  - {fileID: -3253193444426366541, guid: ffcfeddfa297d4d328f1fc4be9061e11, type: 3}
+  - {fileID: -737181413011840186, guid: 7cc19d17be3684d928692306a1fb11fb, type: 3}
+  - {fileID: 1278183561560509872, guid: 92c266db015bd43eb89a23f7e3b49621, type: 3}
+  - {fileID: -2130145742107678009, guid: 8e736e5a955e14fbd93772de5359a1b9, type: 3}
+  - {fileID: 3543433116065506159, guid: 8edcdf26d6f5c47668d119efcfab66fb, type: 3}
+  - {fileID: -6236713194945363207, guid: c6313dc817c034ba9bd59e1749dec5aa, type: 3}
+  - {fileID: -4641077647485429793, guid: c32cd2336eb1c4eacb5b771e376f4fae, type: 3}
+  - {fileID: 6472947323643325921, guid: 82123c4816b934263b63620710c36120, type: 3}
+  explosionFrames:
+  - {fileID: 4315602224601599217, guid: 767dded579c344e2f8c1405e5762b128, type: 3}
+  - {fileID: -6213477892412391994, guid: fb8134396544b4889abe1fbbd330cebf, type: 3}
+  - {fileID: -3704765669403667120, guid: 8353415d663004c129c9232aabbb0801, type: 3}
+  - {fileID: -3251417631470828507, guid: 15e6030bedaa04b19a8b3f0a643eb9df, type: 3}
+  - {fileID: 5556818050576783315, guid: cfca9bbd231cd46f18d960e894a63848, type: 3}
+  - {fileID: -1316846537126965687, guid: bb8987c4b37384218b073a7dfb71dbf2, type: 3}
+  - {fileID: -602904757477084649, guid: 4b5861ed112384ecfaef95b3ac129dc5, type: 3}
+  - {fileID: 6214006015050931938, guid: 030b982cf85744d3e9ff1fc0b8707ff4, type: 3}
+  slashFrames:
+  - {fileID: -9014803834327081820, guid: 6cf83cc3314ce4bf0afc420ae0928ab2, type: 3}
+  - {fileID: -7942040870257615215, guid: 69a429af4b6f64bc1b5682b836ef6cb5, type: 3}
+  - {fileID: -6605356745140108861, guid: e78db3184783140ff87545b69c514437, type: 3}
+  - {fileID: -619670585895594018, guid: 02bae4e5527924c568add9e45cd6ee2d, type: 3}
+  - {fileID: 7545991188992280900, guid: 35a64c41256d74c8ab5c0727432621a2, type: 3}
+  boltFrames:
+  - {fileID: 6443249709818313110, guid: 8bcd96744b78345be99e62091e09a6a5, type: 3}
+  - {fileID: -3795183398887512977, guid: 9cb31f838463a48e898d313b707f1fcb, type: 3}
+  - {fileID: -2861308788912492840, guid: cc506f834c1694f03ae5934adfbbcd9a, type: 3}
+  - {fileID: -8280172744235204991, guid: 519cea2fbeb904021867cbd9c8e909a8, type: 3}
+  energyFieldFrames:
+  - {fileID: -9014803834327081820, guid: deec6c8f0540d45809b587c9982193f4, type: 3}
+  - {fileID: -7942040870257615215, guid: 256c5a4336cc84604965edaf048753eb, type: 3}
+  - {fileID: -6605356745140108861, guid: 06847c095e61b4f8e83d73c013821aeb, type: 3}
+  - {fileID: -619670585895594018, guid: 4e9e7ebbf666f4ecbaf6dc4dd6a056b9, type: 3}
+  - {fileID: 7545991188992280900, guid: 874faeaded73e447dac0fdb896096bce, type: 3}
+  - {fileID: -8093052077834513261, guid: 5474facc1ae984822b1b1b3b2f9246d7, type: 3}
+  - {fileID: -1073536160191737727, guid: f965851c19b82484d8834200bb0ac393, type: 3}
+  - {fileID: 2621181732931821480, guid: 19ea4082dd4d946d7b399aad734de433, type: 3}

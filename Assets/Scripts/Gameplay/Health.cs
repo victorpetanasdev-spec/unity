@@ -22,6 +22,8 @@ public class Health : MonoBehaviour
     public float stunTime = 0.25f;
     [Tooltip("Invulnerable por script (p. ej. el fantasma mientras se desvanece).")]
     public bool invulnerable;
+    [Range(0f, 1f)] [Tooltip("0 = recibe todo el retroceso, 1 = no se mueve al recibir golpes (jefes).")]
+    public float knockbackResistance;
 
     public SpriteRenderer flashRenderer;
     public Color flashColor = new Color(1f, 0.35f, 0.35f, 1f);
@@ -68,7 +70,8 @@ public class Health : MonoBehaviour
         invulnUntil = Time.time + invulnerabilityTime;
         stunUntil = Time.time + stunTime;
 
-        if (rb != null && knockback > 0f && rb.bodyType == RigidbodyType2D.Dynamic)
+        knockback *= 1f - knockbackResistance;
+        if (rb != null && knockback > 0.01f && rb.bodyType == RigidbodyType2D.Dynamic)
         {
             float dir = Mathf.Sign(transform.position.x - sourcePosition.x);
             if (dir == 0f) dir = 1f;
@@ -95,6 +98,38 @@ public class Health : MonoBehaviour
         IsDead = true;
         onDied.Invoke();
     }
+
+    /// <summary>Quita vida ignorando la invulnerabilidad y sin retroceso (caídas al vacío). Mata si llega a 0.</summary>
+    public void LoseHealth(int amount)
+    {
+        if (IsDead) return;
+        CurrentHealth = Mathf.Max(0, CurrentHealth - amount);
+        onDamaged.Invoke(CurrentHealth);
+        if (CurrentHealth <= 0) Die();
+    }
+
+    /// <summary>Cura sin superar la vida máxima. Devuelve true si ha curado algo.</summary>
+    public bool Heal(int amount)
+    {
+        if (IsDead || CurrentHealth >= maxHealth) return false;
+        CurrentHealth = Mathf.Min(maxHealth, CurrentHealth + amount);
+        return true;
+    }
+
+    /// <summary>Cambia la vida máxima y rellena la vida (al crear el personaje con otras estadísticas).</summary>
+    public void SetMaxHealth(int value)
+    {
+        maxHealth = Mathf.Max(1, value);
+        CurrentHealth = maxHealth;
+    }
+
+    /// <summary>Invulnerable durante unos segundos (al reaparecer, tras un dash...).</summary>
+    public void GrantInvulnerability(float seconds)
+    {
+        invulnUntil = Mathf.Max(invulnUntil, Time.time + seconds);
+    }
+
+    public bool IsInvulnerable => invulnerable || Time.time < invulnUntil;
 
     public void Revive()
     {
