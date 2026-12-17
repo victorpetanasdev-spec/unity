@@ -1,0 +1,31 @@
+# Atributos de Unity sin Git LFS.
+# Los PNG y el audio van en el repositorio normal para que Download ZIP
+# traiga los dibujos y el juego se pueda abrir sin instalar Git LFS.
+
+*.cginc                 text
+*.compute               text linguist-language=hlsl
+*.cs                    text diff=csharp
+*.hlsl                  text linguist-language=hlsl
+*.raytrace              text linguist-language=hlsl
+*.shader                text
+
+*.asmdef                text eol=lf linguist-language=json
+*.asmref                text eol=lf linguist-language=json
+*.inputactions          text eol=lf linguist-language=json
+*.shadergraph           text eol=lf linguist-language=json
+*.shadersubgraph        text eol=lf linguist-language=json
+
+*.tss                   text diff=css linguist-language=css
+*.uss                   text diff=css linguist-language=css
+*.uxml                  text linguist-language=xml linguist-detectable
+
+*.anim                  text eol=lf linguist-language=yaml
+*.asset                 text eol=lf linguist-language=yaml
+*.controller            text eol=lf linguist-language=yaml
+*.mat                   text eol=lf linguist-language=yaml
+*.meta                  text eol=lf linguist-language=yaml
+*.overrideController    text eol=lf linguist-language=yaml
+*.prefab                text eol=lf linguist-language=yaml
+*.unity                 text eol=lf linguist-language=yaml
+
+LightingData.asset      binary
